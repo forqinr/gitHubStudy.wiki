@@ -9,7 +9,7 @@
   - `git config --global color.ui auto`
 
 3.Create Private Key
-  -`ssh-keygen -t rsa -C "your_email@example.com"`
+  - `ssh-keygen -t rsa -C "your_email@example.com"`
 
     then ,press `Enter`,later,put the passphrase twice.
     After,we will find the `The key fingerprint` and `The key's randomart image` .
