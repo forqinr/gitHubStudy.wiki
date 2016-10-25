@@ -10,7 +10,9 @@
 
 3.Create Private Key
   -`ssh-keygen -t rsa -C "your_email@example.com"`
-  then ,press `Enter`,later,put the passphrase twice.
-  After,we will find the `The key fingerprint` and `The key's randomart image` .
+
+    then ,press `Enter`,later,put the passphrase twice.
+    After,we will find the `The key fingerprint` and `The key's randomart image` .
+
   - put `cat ~/.ssh/id_rsa.pub` to see the words of passphrase
 
