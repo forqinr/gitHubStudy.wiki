@@ -18,3 +18,8 @@
 
 4.Create Public Key
   - sign in github.com,go to Setting,click "SSH and GPG Keys",then "add new Keys",put in the private key
+
+5.Clone From remote(github)
+  - go to github and open the Responsity want you want to clone
+  - clone the path(like this:`https://github.com/forqinr/gitHubStudy.wiki.git`)(tips:code and wiki have different url)
+  - go to the gitBash,input this command `git clone https://github.com/forqinr/gitHubStudy.wiki.git` (plz change the well path)
