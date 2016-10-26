@@ -16,3 +16,5 @@
 
   - put `cat ~/.ssh/id_rsa.pub` to see the words of passphrase
 
+4.Create Public Key
+  - sign in github.com,go to Setting,click "SSH and GPG Keys",then "add new Keys",put in the private key
