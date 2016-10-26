@@ -23,3 +23,11 @@
   - go to github and open the Responsity want you want to clone
   - clone the path(like this:`https://github.com/forqinr/gitHubStudy.wiki.git`)(tips:code and wiki have different url)
   - go to the gitBash,input this command `git clone https://github.com/forqinr/gitHubStudy.wiki.git` (plz change the well path)
+
+6.Get the Last Version From Remote
+  - `git pull`
+
+7.Commit changes
+  - `git add filename`
+  - `git commit filename -m "commit message"`
+  - `git push`
